@@ -1,0 +1,22 @@
+# Portfolio Rafly Network Engineer - Foto Sudah Terpasang
+
+## Cara Menjalankan
+1. Extract ZIP
+2. Buka folder Portfolio_Rafly_Network_Engineer_Foto di VS Code
+3. Jalankan:
+   npm.cmd install
+   node app.js
+4. Buka:
+   http://localhost:3000
+
+Jika port 3000 penuh, di app.js ubah:
+const PORT = 3000;
+menjadi:
+const PORT = 4000;
+
+Lalu buka:
+http://localhost:4000
+
+## Login Admin
+Email: admin@raflyportfolio.com
+Password: admin123
